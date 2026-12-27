@@ -2,7 +2,7 @@
 
 **Discord (help / chat / updates): https://discord.gg/EpH2Mr9RQf** 
 
-STabile Fix forthe [mansoor0x/exlpo](https://github.com/mansoor0x/exlpo).
+Stabile Fix for the [mansoor0x/exlpo](https://github.com/mansoor0x/exlpo).
 The Source Code by **mansoor0x** 
 The Fix by **prime.exe**
 The Designe by **prime.exe**
